@@ -1,0 +1,218 @@
+name,status,id,details
+Business Lending,SUCCESS,b11c847c-ea02-426e-a126-79dc7fee756e,Created successfully
+Student Loans,SUCCESS,f0425ece-2e13-48e5-91b7-7bfc4eed2082,Created successfully
+Indirect Lending,SUCCESS,417b0b1f-b72c-469e-b099-75100e13af8a,Created successfully
+Unsecured Loans,SUCCESS,2711c5e3-69f9-4d8a-80a2-f176216b7035,Created successfully
+Secured Loans,SUCCESS,ca696cb3-633e-4a86-b6cd-594e7c87a1df,Created successfully
+Auto Loans,SUCCESS,2b1b43e6-fd9d-41f0-bdb0-c1bd4dbff544,Created successfully
+Lien / Title,SUCCESS,b918e5cf-9d30-4833-ba8f-070c2c0a5445,Created successfully
+Cunexus,SUCCESS,2e0a185c-6497-4dd7-a24c-66a5f44de8c8,Created successfully
+Correspondant Partner,SUCCESS,9800146a-45c6-49c9-a3b8-1cfc0c39575e,Created successfully
+Promotions,SUCCESS,7a662df5-169c-438d-883a-d6a56d674a3a,Created successfully
+Calculator,SUCCESS,440de5ab-ad50-4368-b06d-06e6c87c3396,Created successfully
+Credit Score,SUCCESS,fe00c905-cd96-40d4-bf24-235f977a666b,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""aea931d6-cd25-4552-93b7-c465fc47edde"",""details"":[],""errors"":[]}"
+Deposit Account Holds,SUCCESS,0c2e1376-3362-47c0-a7c0-c2c03b24de6c,Created successfully
+Charge off,SUCCESS,8fa0b784-4b75-49a7-b292-daaae3c057f9,Created successfully
+Restrictions,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Restrictions' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Restrictions' is already in use."",""messageParams"":{},""contextId"":""834cf31d-873a-4297-94f8-bd678d714500"",""details"":[],""errors"":[]}"
+Temporary Forbearance,SUCCESS,f1d3e7f3-9df2-4337-b2e1-19ede0279544,Created successfully
+Reposession,SUCCESS,03d6e66d-ceac-4669-ab63-b030fabe23c6,Created successfully
+Deceased Member,SUCCESS,1dec6ddf-64aa-41e1-90b0-34568a9fff4d,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""47cc6895-487f-4c38-95f0-6b778fcc4387"",""details"":[],""errors"":[]}"
+Payment,SUCCESS,e711f2c7-89f0-4ddb-8169-3f733d0421c4,Created successfully
+Pay Down,SUCCESS,859c17ed-d6de-4df0-8174-5df74580e5b7,Created successfully
+Payoff,SUCCESS,524bb8f3-c81d-47c5-a51e-95e0b429c215,Created successfully
+Billing,SUCCESS,b969d162-1917-47f0-aeba-756b1e239ec1,Created successfully
+Subsequent Action,SUCCESS,e675e283-3464-4369-b8e1-9dc41c30c651,Created successfully
+Insurance Check,SUCCESS,2018682e-655e-41e0-a85a-c6b5b4dfda39,Created successfully
+Force Placed Insurance,SUCCESS,ae884141-1740-45b6-a030-20e7ade11e4b,Created successfully
+Late Fee,SUCCESS,85c238b1-5ae4-4ef0-9345-2909a424322c,Created successfully
+Escrow Analysis,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Escrow Analysis' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Escrow Analysis' is already in use."",""messageParams"":{},""contextId"":""099514b3-da61-4019-8bb9-1240ef0ee01f"",""details"":[],""errors"":[]}"
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""92321c20-bbd2-4788-9f19-0cb42867af5c"",""details"":[],""errors"":[]}"
+Payment,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Payment' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Payment' is already in use."",""messageParams"":{},""contextId"":""58f21b44-234b-4b0f-b65f-7bfa01426836"",""details"":[],""errors"":[]}"
+Advance,SUCCESS,69e81ecd-4100-4ba0-bd10-3f1139790f63,Created successfully
+Statement,SUCCESS,7ebb72a6-88de-4d6e-99db-9de4592866f7,Created successfully
+Transaction Research,SUCCESS,e2945d47-1508-43ba-af8e-e7a172353ab9,Created successfully
+Declined Transaction,SUCCESS,fb8da7d8-497c-4bec-8f90-ad6494fa409f,Created successfully
+Authorized User,SUCCESS,1d7e4347-5a97-49b4-ad46-4a2672a881aa,Created successfully
+Charged Off,SUCCESS,36427a04-c8a5-4e86-8c8a-ca030a8bc309,Created successfully
+Restrictons,SUCCESS,41dbca4f-ff10-405a-a22f-ababd759e30d,Created successfully
+Scorecard Rewards,SUCCESS,3103f8a9-50c5-4e1a-bdfb-450d4d1acaa4,Created successfully
+Dispute,SUCCESS,f2bdd5da-c3d0-4092-a53b-7769e4b57578,Created successfully
+Close,SUCCESS,9d8aa99f-c757-49b5-a84d-d65862a49f3d,Created successfully
+Replacement Card,SUCCESS,194dd14c-ed71-478c-87d1-38caf7f897fb,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""185f7a4e-0511-4677-b057-270192bba0a2"",""details"":[],""errors"":[]}"
+Fraud / Merchant Disputes,SUCCESS,063ed07c-110a-4897-9d8a-147d050adca5,Created successfully
+Provisional Credit,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Provisional Credit' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Provisional Credit' is already in use."",""messageParams"":{},""contextId"":""c3fb1457-e5ba-41aa-80cd-41284355bed7"",""details"":[],""errors"":[]}"
+Agreement,SUCCESS,2235a5ca-c8b1-4fa1-81f4-fcab1bcd757d,Created successfully
+Transaction Research,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Transaction Research' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Transaction Research' is already in use."",""messageParams"":{},""contextId"":""9d61bc5e-c167-4821-993b-aba62d76c17f"",""details"":[],""errors"":[]}"
+Declined Transaction,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Declined Transaction' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Declined Transaction' is already in use."",""messageParams"":{},""contextId"":""68367ac6-d0e3-466d-b0b9-93453ba51b4c"",""details"":[],""errors"":[]}"
+Hold Review,SUCCESS,1431e0e5-bb1a-4fcf-8130-c9df3855911e,Created successfully
+Limit Increase,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Limit Increase' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Limit Increase' is already in use."",""messageParams"":{},""contextId"":""afb8c949-c7d6-4002-b07c-46c15b344f27"",""details"":[],""errors"":[]}"
+Order / Replacement Debit Card,SUCCESS,4bca0361-7fc5-4531-a714-1dbbc2a10326,Created successfully
+Travel Notification,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Travel Notification' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Travel Notification' is already in use."",""messageParams"":{},""contextId"":""78a25e70-5a03-4d77-a1b3-a88262fc9e26"",""details"":[],""errors"":[]}"
+Activation / Pin,SUCCESS,23db595a-1530-4eb8-aee5-71ab0849241b,Created successfully
+Atm Deposit Dispute,SUCCESS,27681ced-13ae-429b-8d16-1262a0235513,Created successfully
+Minor,SUCCESS,b1f58051-4f44-45c1-89b7-f0cf738e0900,Created successfully
+Fees,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Fees' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Fees' is already in use."",""messageParams"":{},""contextId"":""23bee5e6-a4ce-45b5-b0f2-809d63fee54c"",""details"":[],""errors"":[]}"
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""094fb036-02fa-4132-bbed-f9945b78250e"",""details"":[],""errors"":[]}"
+Person to Person Transfer,SUCCESS,c401ef9d-88b4-4fd2-83c8-bc25743a6f41,Created successfully
+External Transfers,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'External Transfers' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'External Transfers' is already in use."",""messageParams"":{},""contextId"":""62a36415-25d1-4db9-a913-d890aec083ac"",""details"":[],""errors"":[]}"
+Payments,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Payments' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Payments' is already in use."",""messageParams"":{},""contextId"":""0687c6e8-0171-489d-94b5-9f5a33d57374"",""details"":[],""errors"":[]}"
+Log-in,SUCCESS,0c47b44e-99fa-4fba-82b2-d3f137933238,Created successfully
+Registration,SUCCESS,c06f1793-c1f6-4991-9e42-a742e70fbbe2,Created successfully
+Mobile Deposits,SUCCESS,6b380e40-f655-4e48-a51e-d453918a9633,Created successfully
+Agreement Creation,SUCCESS,857d34d6-d40a-4ce0-b6a8-16dce31f3bad,Created successfully
+Agreement Review,SUCCESS,bcffaa73-9046-47b0-80f6-9f92c0807e4f,Created successfully
+Bill Payer,SUCCESS,c69b766d-19a8-429d-8070-4c29e3533887,Created successfully
+E-statement,SUCCESS,0c605764-54c3-4ac1-908e-2935e06d6f6c,Created successfully
+Card Control,SUCCESS,240fdc0d-1202-42bb-b2fa-6e0110da8a21,Created successfully
+ECS,SUCCESS,1f785b69-4f4f-4baa-a565-a3e51c336c18,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""be4e1355-575a-463a-930e-c2cdb78ccb8e"",""details"":[],""errors"":[]}"
+Lead or Referral,SUCCESS,c5adc862-295f-42dc-af20-d33897deecc5,Created successfully
+Restrictions,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Restrictions' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Restrictions' is already in use."",""messageParams"":{},""contextId"":""4c8584b7-3279-4433-acbd-66ab15482b10"",""details"":[],""errors"":[]}"
+Dormant / Inactive,SUCCESS,ac2f9b33-e721-4a4c-864f-bc43dc03ca36,Created successfully
+Compromised,SUCCESS,0a814caa-e80e-418d-bf65-741610b7080a,Created successfully
+Change of Address,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Change of Address' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Change of Address' is already in use."",""messageParams"":{},""contextId"":""c5977917-06b8-492f-9f2a-ed45e99d8d25"",""details"":[],""errors"":[]}"
+Name Change Procedures,SUCCESS,47ebcd73-df48-4e81-ab4e-ba2195bba431,Created successfully
+Account Title,SUCCESS,3f3fc703-48a2-4e0c-ae09-916815c7330b,Created successfully
+Account Roles,SUCCESS,7745e641-f9d9-4802-a03b-3646b8edabdb,Created successfully
+Verification,SUCCESS,f0461a8c-4205-4e3d-b852-9166590bb2bb,Created successfully
+NRA Updates,SUCCESS,37e3c5a9-f51e-4797-8116-e9e4f0286679,Created successfully
+Tax Identification Number Change,SUCCESS,bc5b3552-7d8f-4b6f-9b88-f3a63bb57ba7,Created successfully
+Add / Remove Services,SUCCESS,8243a73a-2867-4fd5-83aa-cd80146c0f31,Created successfully
+Statements,SUCCESS,c4f4c6f0-b7eb-4c94-8f10-8b35d334f94f,Created successfully
+Copies of Checks,SUCCESS,a14afe35-dfe2-4bc1-b3c8-37c41db6b820,Created successfully
+Account / Balance Letter,SUCCESS,1fc1047a-757b-4c23-8627-fc4e60228e07,Created successfully
+Gift Cards,SUCCESS,660f4458-f0e9-44c4-9dec-0fd19bfc9504,Created successfully
+Tax Forms,SUCCESS,913b52ab-2377-4f2f-a439-5b2f31f0225a,Created successfully
+Check Order,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Check Order' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Check Order' is already in use."",""messageParams"":{},""contextId"":""69926b7f-1b09-4852-8615-d263128ea321"",""details"":[],""errors"":[]}"
+Pre-Authorizations,SUCCESS,44b88ba1-aa13-4bbe-a359-2604b7d2be01,Created successfully
+Courtesy Overdraft Procedures,SUCCESS,9ba45c85-d02a-4339-b75e-9859b76c69d9,Created successfully
+Privilege Pay,SUCCESS,636f05ca-a756-4b02-ad34-5c80bdf21041,Created successfully
+Non-Member Savings,SUCCESS,2f2a6bdd-f160-49ae-a889-9cf5af7c3d2a,Created successfully
+Safe Deposit Box,SUCCESS,43e69ff2-cd06-4a8c-9e33-b889fcf42791,Created successfully
+Notary,SUCCESS,4fad94af-deb9-4428-b82f-0f22daa6b31b,Created successfully
+Corespondance,SUCCESS,8239d032-da28-455c-a3f0-311ce9e509a0,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""2606bc0e-8971-40eb-aac7-e8817aa20666"",""details"":[],""errors"":[]}"
+Charged off,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Charged off' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Charged off' is already in use."",""messageParams"":{},""contextId"":""649b4533-01c5-462e-bb2a-6eeb44528c5f"",""details"":[],""errors"":[]}"
+Deceased Member,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Deceased Member' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Deceased Member' is already in use."",""messageParams"":{},""contextId"":""49767a4d-79e8-4596-9e47-83e28d79e117"",""details"":[],""errors"":[]}"
+Fraud,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Fraud' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Fraud' is already in use."",""messageParams"":{},""contextId"":""d0429354-186a-484e-bc97-acfc06d29e02"",""details"":[],""errors"":[]}"
+Account Closure,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Account Closure' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Account Closure' is already in use."",""messageParams"":{},""contextId"":""611c368f-b2d0-4970-a2b8-69df8ba6310f"",""details"":[],""errors"":[]}"
+Membership Closure,SUCCESS,4b3f677b-7d21-4a38-a7c1-129768e666a2,Created successfully
+Unclaimed Funds,SUCCESS,6cf2c195-da94-460e-8e93-8069fd8ae33d,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""74f2ce5d-2fbe-45b3-8042-6b8daecfa216"",""details"":[],""errors"":[]}"
+Domestic Wire,SUCCESS,35b34c13-457f-4802-9028-045d61746c65,Created successfully
+Domestic International Wire,SUCCESS,a4d9f482-7ca0-40c4-8d1e-f2069bbed48c,Created successfully
+International Wire,SUCCESS,89c969a5-e048-434e-90b7-6f9451acaa50,Created successfully
+Written Statement,SUCCESS,843f7b47-21b0-4560-af32-084f6a307658,Created successfully
+Warehousing Item,SUCCESS,c893bec0-539e-40b6-80a0-1b802bbfe02b,Created successfully
+ACH Rejected,SUCCESS,20a9f71e-4aa3-4f40-b842-b94949b4446c,Created successfully
+ACH Stop Payment,SUCCESS,f4e19663-527d-4f9f-a433-50c923f2eba8,Created successfully
+External Transfers,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'External Transfers' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'External Transfers' is already in use."",""messageParams"":{},""contextId"":""cce03220-7038-44e8-b3b8-074de084cffa"",""details"":[],""errors"":[]}"
+Direct Deposit,SUCCESS,c74d2c34-cf71-48d3-a05d-821bd256ccd3,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""ed1592ac-b63f-41ad-a275-08ee0ce0f0b0"",""details"":[],""errors"":[]}"
+DNA Procedures,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'DNA Procedures' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'DNA Procedures' is already in use."",""messageParams"":{},""contextId"":""b7ebffd1-5131-4c6e-b731-23369fa572b3"",""details"":[],""errors"":[]}"
+Ascensus Procedures,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Ascensus Procedures' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Ascensus Procedures' is already in use."",""messageParams"":{},""contextId"":""561a3d97-27bb-4ae1-a5ea-36c42f0d56d1"",""details"":[],""errors"":[]}"
+Contribution / Distribution,SUCCESS,9b10d4ad-3b81-4e9e-a6d4-d33bb07a376a,Created successfully
+Transfer Information,SUCCESS,0db68cad-e15a-4bdd-b94d-930d5d24daf4,Created successfully
+Correction,SUCCESS,25a4ae79-8d3d-469c-86e1-287358052061,Created successfully
+Certificates,SUCCESS,ee4538ac-5491-4016-b81f-12fb912accdd,Created successfully
+Beneficiary,SUCCESS,3f4ae5ea-3264-4631-a658-8cd67a472812,Created successfully
+Coverdell (ESA),SUCCESS,30a3244d-0871-4c22-98e0-074ab8b1aecc,Created successfully
+Health Savings (HSA),SUCCESS,37bb1fad-b9de-48f4-95ab-28a2cb070462,Created successfully
+Inherited IRA,SUCCESS,acdaf740-6cc5-4969-9d0e-8b9271b82c23,Created successfully
+Rates,SUCCESS,494338ad-96f2-4c01-b31b-5887a42b0b67,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""f31bcbd1-8606-42b7-871d-3c176881b2be"",""details"":[],""errors"":[]}"
+Transaction Inquiry,SUCCESS,42daaa37-33e3-43c2-b0c5-857b3a3de287,Created successfully
+Holds,SUCCESS,64d31f34-83d4-4996-884c-0a021ab1793a,Created successfully
+Account Fees / Charges,SUCCESS,c104d80b-4fd1-4bf9-be40-50398da894fd,Created successfully
+Balance Discrepancy,SUCCESS,ce1e05da-779c-4295-85cf-5863451e0452,Created successfully
+Bonds,SUCCESS,e2fc16e3-8610-4efa-bb33-161aad23d56a,Created successfully
+Non-Member,SUCCESS,72556483-87ad-477d-bd5c-b3cb5098b3bf,Created successfully
+Unauthorized,SUCCESS,bd1fc7dc-4da6-43e5-a80b-def5d3eb2ec1,Created successfully
+Returned Check,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Returned Check' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Returned Check' is already in use."",""messageParams"":{},""contextId"":""c3f16187-5646-4a4a-b4a9-c1d26f6d6d51"",""details"":[],""errors"":[]}"
+Third Party Check,SUCCESS,9d93007f-6b36-45ca-803d-c5319d49b900,Created successfully
+Foreign Check,SUCCESS,5f695d4f-98a4-4f76-ba96-5994ef20d862,Created successfully
+Stop Payment,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Stop Payment' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Stop Payment' is already in use."",""messageParams"":{},""contextId"":""200f76db-93c3-4b6b-bcd2-bfbc53de8fbd"",""details"":[],""errors"":[]}"
+Official Checks,SUCCESS,13598ec0-4b4e-4d24-9218-61357e1c7ce0,Created successfully
+Money Orders,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Money Orders' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Money Orders' is already in use."",""messageParams"":{},""contextId"":""2627678c-b478-4f09-8f36-2a3d6be40a68"",""details"":[],""errors"":[]}"
+Regulation CC Funds Availability,SUCCESS,f5ac8959-a13b-416c-a019-9c2e1171b40c,Created successfully
+Transactional Policy,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Transactional Policy' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Transactional Policy' is already in use."",""messageParams"":{},""contextId"":""c7346eae-9bb6-47d7-8a8e-c466c6dba78e"",""details"":[],""errors"":[]}"
+Cash Advance,SUCCESS,16056c5a-da35-453d-9bb1-47464c1ff1f0,Created successfully
+Proofing,SUCCESS,4a601bde-5ad6-41d3-a802-8d2724bb3b83,Created successfully
+Cash Shipment,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Cash Shipment' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Cash Shipment' is already in use."",""messageParams"":{},""contextId"":""49635e1b-8987-40aa-8908-b53981061706"",""details"":[],""errors"":[]}"
+Reports,SUCCESS,acd8ae5f-0f0f-449c-9aba-42baa0880ce6,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""9dc2b892-dfcc-421a-9148-6ce6af8c7577"",""details"":[],""errors"":[]}"
+New Accounts,SUCCESS,6c3855c6-b676-46e8-be7e-35b891d9c51c,Created successfully
+RA / NRA,SUCCESS,46777a57-3968-4df0-9073-3f7b344bed5f,Created successfully
+Identification,SUCCESS,e5be99f0-3503-46e2-830b-228a44e8f0c4,Created successfully
+Funding,SUCCESS,55dda719-fc6a-41a9-b19d-0f7de13cfd3c,Created successfully
+Share Draft Savings,SUCCESS,77bc8db5-3046-4913-8247-0fca7937dc42,Created successfully
+Share Draft Checking,SUCCESS,bf22430b-56a5-4453-b73e-3462a91b4336,Created successfully
+Money Market,SUCCESS,f452fd68-b688-4e9e-87ed-d25891b50056,Created successfully
+Share Certificate,SUCCESS,d49c983a-5107-4e3b-a9e2-0b18def2b8f1,Created successfully
+Jumbo Certificate,SUCCESS,4d47138f-74d5-40fc-b41f-90820b018ec8,Created successfully
+Smart Checking,SUCCESS,459f9d13-62da-44bd-bb7e-fab1c853b87d,Created successfully
+Youth Savings,SUCCESS,edee2871-9b2a-4ee6-8b60-5c57f8fc1b99,Created successfully
+High Yield Savings,SUCCESS,40b340cf-1b8a-4ab8-ad92-76181ac32fac,Created successfully
+Error,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Error' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Error' is already in use."",""messageParams"":{},""contextId"":""0d91e334-b3e9-4048-b5ab-f469f197f482"",""details"":[],""errors"":[]}"
+Rate Review,SUCCESS,2a7756aa-a342-46a5-90ff-35cb3050edeb,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""8742026b-f9bb-4bd6-80d3-43b5907f7f22"",""details"":[],""errors"":[]}"
+Status Check,SUCCESS,fd4720b4-0554-496d-95c6-f9ce100e025d,Created successfully
+Decision Making,SUCCESS,b2b809a1-a839-4a71-968e-06d3f4cb1e5e,Created successfully
+IT Related,SUCCESS,b789d8af-8a92-4d6e-8eef-6cb3cce11f23,Created successfully
+Wrong Extension,SUCCESS,04c0dd0e-f200-447a-b712-0c0027067159,Created successfully
+Help Not Needed,SUCCESS,5e12fae0-7747-4ef5-b719-0ee7237e7177,Created successfully
+Coaching Opportunity,SUCCESS,9b3f4eba-fd06-4a89-9610-73e63a29a9f4,Created successfully
+Incentive,SUCCESS,176c994e-b1f9-42b4-82fa-dd9edf3e25ec,Created successfully
+Contact Center - Referred to Internal Support,SUCCESS,087d763b-197b-4989-b7bd-f6088db5eda8,Created successfully
+Call Disconnected,SUCCESS,5bb3e075-ed63-457c-b8e0-cb0b95feb4d5,Created successfully
+Escalation - Follow Up Needed,SUCCESS,eb9bd163-e14b-42df-bd37-64cfb8efda03,Created successfully
+Third Party,SUCCESS,9faa470a-96bd-4224-b8a1-174ba4659237,Created successfully
+Corespondance,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Corespondance' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Corespondance' is already in use."",""messageParams"":{},""contextId"":""31b005fb-95dd-42de-8873-8dfb66f6887c"",""details"":[],""errors"":[]}"
+Appointment Banking,SUCCESS,1aa0cd7f-b92d-43ab-a4c9-a738d9fa2701,Created successfully
+Business Procedures,SUCCESS,8fdafe94-995f-483c-ba54-c165f82149bc,Created successfully
+Custodial,SUCCESS,3e7dbdc4-0dd3-424d-b2ee-60ab4fd77943,Created successfully
+Guardianship,SUCCESS,9e239bd5-c97b-437e-a5e0-212c7119ac84,Created successfully
+Representative Payee,SUCCESS,750e098b-f187-47e0-bbf9-284b47374796,Created successfully
+Estate,SUCCESS,340aed11-8422-4a08-8b07-28d9db624cf4,Created successfully
+Trust,SUCCESS,ff48b016-78a8-402e-aa3d-799931c5730d,Created successfully
+POA,SUCCESS,017bc5a5-94fd-4ece-b70c-113d4d895504,Created successfully
+Roles,SUCCESS,ba19f07f-e3db-43d0-bca6-faa7951107ff,Created successfully
+Agreements,SUCCESS,4f5ec70c-78d2-4d93-af2f-5b561b250c96,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""692fe8cb-5301-4460-8b36-7448808f9c97"",""details"":[],""errors"":[]}"
+OnBase,SUCCESS,2ebaec34-70f3-43d4-8863-fd26022b14c1,Created successfully
+DNA,SUCCESS,e60ade06-370c-41e4-9220-5c771564f1ac,Created successfully
+Digital Insight,SUCCESS,8e0cfbac-00af-4fd6-be31-0f374b319698,Created successfully
+AVOKA / Workspaces,SUCCESS,8893b521-a222-4a22-91be-cc01fa2b88bc,Created successfully
+Velocity,SUCCESS,e7d565b5-b015-4a8a-b9c0-deb0915be671,Created successfully
+Genesys,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Genesys' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Genesys' is already in use."",""messageParams"":{},""contextId"":""78d66dcd-9652-48cb-a08d-be92d4532e06"",""details"":[],""errors"":[]}"
+SmartHub,SUCCESS,1c235768-9e41-4031-9553-8bb219ce3a73,Created successfully
+SmartDesk,SUCCESS,94c26e26-cda6-48ba-9c13-1893262516b5,Created successfully
+Client Central,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Client Central' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Client Central' is already in use."",""messageParams"":{},""contextId"":""82cf3a4e-1569-4023-9931-8204bbd9c169"",""details"":[],""errors"":[]}"
+SalesForce,SUCCESS,e6dbcf6b-047a-4b1e-82fa-79bb8beb1c45,Created successfully
+Client Workstation,SUCCESS,7f199fa6-4772-440d-9470-a81057d55b3c,Created successfully
+Loan Director,SUCCESS,4ae3aca0-7742-4295-b245-0fa4e0febc9d,Created successfully
+Cunexus,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Cunexus' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Cunexus' is already in use."",""messageParams"":{},""contextId"":""17adfe73-009c-40ad-9bc2-3088f43cda8c"",""details"":[],""errors"":[]}"
+Compass,SUCCESS,fc5056d1-20c0-4c75-9aa2-7f38903753dd,Created successfully
+DocuSign,SUCCESS,83a2a045-224d-480b-b7f8-622bc39cfe84,Created successfully
+Paymentus,SUCCESS,7a85b4bd-37a5-4956-b980-07d159761d29,Created successfully
+Loan Payment Platform,SUCCESS,d436ae15-bf63-4e26-ae89-e38e62a102c3,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""c61c6b3d-12dd-4e26-b433-ce3c732e8cd0"",""details"":[],""errors"":[]}"
+HYS,SUCCESS,8d775416-8e81-4346-aa51-4c95e7e4d800,Created successfully
+Florida Promotions,SUCCESS,a1100687-9928-4706-aa4c-7f8cbfe57947,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""9b8be584-2fa8-4888-b29e-5cbf879fcb58"",""details"":[],""errors"":[]}"
+Schedule,SUCCESS,80ac8616-23f8-44ad-bacf-cfe00666c0ca,Created successfully
+On the spot,SUCCESS,13480133-49b8-475e-938d-a35d30b26bd8,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""ffafb64d-0952-42c0-98ea-6c8715b5b588"",""details"":[],""errors"":[]}"
+Limits,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Limits' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Limits' is already in use."",""messageParams"":{},""contextId"":""63e98c20-5e93-470e-92e1-e085a6e490bb"",""details"":[],""errors"":[]}"
+Official Check,SUCCESS,4a2fbefb-d032-4164-8acc-3f75baf9e78d,Created successfully
+Dispute,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Dispute' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Dispute' is already in use."",""messageParams"":{},""contextId"":""ad0ff46d-e536-4ce4-ade1-81eaa8feef29"",""details"":[],""errors"":[]}"
+Transaction Inquiry,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Transaction Inquiry' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Transaction Inquiry' is already in use."",""messageParams"":{},""contextId"":""f1e41742-0fcd-40aa-a976-576517443e1e"",""details"":[],""errors"":[]}"
+Verification,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Verification' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Verification' is already in use."",""messageParams"":{},""contextId"":""0f8f4d6e-7f44-40b8-807f-5aa05d2e9476"",""details"":[],""errors"":[]}"
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""4a403236-3331-4052-8936-1d19c8b00966"",""details"":[],""errors"":[]}"
+New Member,SUCCESS,9e2bbd04-2710-460f-972c-ea4b15de42ec,Created successfully
+Refer-a-Friend,SUCCESS,de8aef33-4fa8-4f2b-b385-deea96fb4242,Created successfully
+New Money Certificate,SUCCESS,85acfa91-9d19-41b0-9307-50d46a0d86ee,Created successfully
+Other,FAILED,,"HTTP 400: {""message"":""Wrapup code name 'Other' is already in use."",""code"":""duplicate.name"",""status"":400,""messageWithParams"":""Wrapup code name 'Other' is already in use."",""messageParams"":{},""contextId"":""348acfa0-e20b-4621-9a7d-b011def1dd81"",""details"":[],""errors"":[]}"
